@@ -28,7 +28,7 @@ app.use((_req, res, next) => {
   next();
 });
 app.use(cors({ origin: checkOrigin, methods: ['GET', 'POST'] }));
-app.get('/', (_req, res) => res.json({ status: 'ok', app: 'Lokal Realtime Server', version: '1.2' }));
+app.get('/', (_req, res) => res.json({ status: 'ok', app: 'Lokal Realtime Server', version: '1.0' }));
 
 const server = http.createServer(app);
 const io = new Server(server, {
